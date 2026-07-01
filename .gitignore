@@ -1,0 +1,14 @@
+# Do NOT upload secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
